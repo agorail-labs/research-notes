@@ -1,5 +1,5 @@
 {
-  "_comment": "Proposed Zenodo deposit metadata for the AGRN v1.0.0 release (published 20 December 2026). No deposit has been made and no DOI has been reserved or assigned. On deposit, Zenodo assigns the DOI; it must be added here and to CITATION.cff / research-index.json at that time.",
+  "_comment": "Zenodo deposit made for AGRN-0001 on 2026-12-20. DOI: 10.5281/zenodo.25453798.",
   "access_right": "open",
   "creators": [
     {
@@ -21,7 +21,7 @@
   ],
   "language": "eng",
   "license": "cc-by-4.0",
-  "notes": "Code and fixtures in the deposit are licensed Apache-2.0; prose is CC BY 4.0 (see LICENSING.md in the deposit). The sepa library itself is not part of the deposit. DOI: to be assigned by Zenodo on deposit \u2014 intentionally absent here.",
+  "notes": "Code and fixtures in the deposit are licensed Apache-2.0; prose is CC BY 4.0 (see LICENSING.md in the deposit). The sepa library itself is not part of the deposit. DOI: 10.5281/zenodo.25453798.",
   "publication_type": "report",
   "related_identifiers": [
     {
@@ -49,8 +49,9 @@
       "scheme": "url"
     }
   ],
-  "title": "Agorail Research Notes (AGRN) \u2014 AGRN-0001: OrgnlUETR Preservation in a SEPA pain.002 Parser",
+  "title": "When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser",
   "upload_type": "publication",
   "version": "1.0.0",
-  "publication_date": "2026-12-20"
+  "publication_date": "2026-12-20",
+  "doi": "10.5281/zenodo.25453798"
 }

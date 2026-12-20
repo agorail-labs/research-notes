@@ -17,7 +17,7 @@ repository alone.
 
 | ID | Title | Type |
 |---|---|---|
-| AGRN-0001 | [When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser](notes/AGRN-0001-fin09a-sepa-uetr/note.md) | Upstream engineering case study |
+| AGRN-0001 | [When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser](notes/AGRN-0001-fin09a-sepa-uetr/note.md) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25453798.svg)](https://doi.org/10.5281/zenodo.25453798) | Upstream engineering case study |
 
 ## Reproducing a note
 
@@ -41,7 +41,7 @@ python3 tools/check_archive.py
 
 Cite the individual note you use (see its `metadata.yaml` and the
 BibTeX entry in its `note.md`). `CITATION.cff` and `CITATION.bib` cite
-this repository as a whole. No DOI has been assigned to this release.
+this repository as a whole. AGRN-0001, the note in this release, is archived on Zenodo: DOI [10.5281/zenodo.25453798](https://doi.org/10.5281/zenodo.25453798). The DOI identifies AGRN-0001, not the series as a whole.
 
 ## Licensing
 

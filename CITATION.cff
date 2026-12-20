@@ -10,9 +10,10 @@ authors:
 version: 1.0.0
 date-released: 2026-12-20
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25453798"
 # Licence note: CC BY 4.0 applies to the research prose and
 # Apache-2.0 to the code and fixtures (see LICENSING.md).
-# date-released is the publication date of v1.0.0. No DOI exists.
+# date-released is the publication date of v1.0.0.
 keywords:
   - reproducible research
   - ISO 20022
@@ -21,6 +22,9 @@ keywords:
   - UETR
   - Rust
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25453798"
+    description: "Zenodo archival DOI for AGRN-0001, the note contained in this release (not a series-level DOI)"
   - type: other
     value: "AGRN-0001"
     description: "Inaugural note contained in this release"

@@ -17,5 +17,5 @@ licensing:
   prose: CC BY 4.0
   code: Apache-2.0
   fixtures: Apache-2.0
-doi: none (not assigned)
+doi: 10.5281/zenodo.25453798
 verification: "Fresh three-version replay executed 2026-12-20: original 66-document corpus (66 documents, 313 OrgnlUETR occurrences, 100 distinct values) — sepa 0.10.0 preserved 0/313, 0.11.0 313/313, 0.12.0 313/313, per-transaction association checked; minimal example executed, outputs match spec. Corpus (corpus66/), fixtures (fixtures/), example (example/) and replay tooling (replay/) are included in this repository."

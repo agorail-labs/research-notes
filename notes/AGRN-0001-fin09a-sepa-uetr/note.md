@@ -4,7 +4,7 @@
 **Author:** Arjun Garg
 **Affiliation:** Agorail Labs, independent research initiative
 **ORCID:** 0009-0003-3474-0840
-**Published:** 20 December 2026 · Version 1.0.0 · Agorail Research Notes (AGRN). No DOI assigned.
+**Published:** 20 December 2026 · Version 1.0.0 · Agorail Research Notes (AGRN). DOI: [10.5281/zenodo.25453798](https://doi.org/10.5281/zenodo.25453798).
 **Licence:** CC BY 4.0 (prose); Apache-2.0 (fixtures and example code) — see the repository LICENSING.md
 **Subject software:** hupe1980/sepa (Rust), releases 0.10.0, 0.11.0 and 0.12.0
 
