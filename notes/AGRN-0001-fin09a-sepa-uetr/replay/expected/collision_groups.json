@@ -1,0 +1,102 @@
+{
+ "corpus66|0.10.0": {
+  "a8ffc6cfa8536da7": [
+   "bankref1.xml",
+   "bankref2.xml",
+   "none1.xml",
+   "none2.xml",
+   "none3.xml",
+   "none4.xml",
+   "uetr1.xml",
+   "uetr2.xml",
+   "uetr3.xml",
+   "uetr4.xml"
+  ],
+  "e9fc57a52eb45ce8": [
+   "both1.xml",
+   "instr1.xml"
+  ],
+  "a517f29c2043398b": [
+   "both2.xml",
+   "instr2.xml"
+  ],
+  "142962b14cbf9fbe": [
+   "both3.xml",
+   "instr3.xml"
+  ],
+  "fc76cd68fef16909": [
+   "both4.xml",
+   "instr4.xml"
+  ],
+  "ad54ae201d9a8f46": [
+   "fixed1.xml",
+   "fixed2.xml"
+  ],
+  "4bafd4cb75d1ce05": [
+   "hundred.xml",
+   "hundred_swap.xml"
+  ],
+  "fff8b5b384dcf972": [
+   "pair_uetr1.xml",
+   "pair_uetr2.xml"
+  ],
+  "99e84c07574d5285": [
+   "perm0.xml",
+   "perm1.xml",
+   "perm10.xml",
+   "perm11.xml",
+   "perm12.xml",
+   "perm13.xml",
+   "perm14.xml",
+   "perm15.xml",
+   "perm16.xml",
+   "perm17.xml",
+   "perm18.xml",
+   "perm19.xml",
+   "perm2.xml",
+   "perm20.xml",
+   "perm21.xml",
+   "perm22.xml",
+   "perm23.xml",
+   "perm3.xml",
+   "perm4.xml",
+   "perm5.xml",
+   "perm6.xml",
+   "perm7.xml",
+   "perm8.xml",
+   "perm9.xml"
+  ]
+ },
+ "corpus66|0.11.0": {
+  "c386d2fbfb413485": [
+   "none1.xml",
+   "none2.xml",
+   "none3.xml",
+   "none4.xml"
+  ]
+ },
+ "corpus66|0.12.0": {
+  "c386d2fbfb413485": [
+   "none1.xml",
+   "none2.xml",
+   "none3.xml",
+   "none4.xml"
+  ]
+ },
+ "fixtures8|0.10.0": {
+  "49e79bdc03e52001": [
+   "hundred_a.xml",
+   "hundred_b.xml"
+  ],
+  "b56cda23af42d042": [
+   "min_pair_alpha.xml",
+   "min_pair_beta.xml"
+  ],
+  "a3d2a63f226fdd7e": [
+   "mixed_uetr_a.xml",
+   "mixed_uetr_b.xml"
+  ]
+ },
+ "fixtures8|0.11.0": {},
+ "fixtures8|0.12.0": {}
+}

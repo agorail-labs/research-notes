@@ -1,0 +1,56 @@
+{
+  "_comment": "Proposed Zenodo deposit metadata for the AGRN v1.0.0 release (published 20 December 2026). No deposit has been made and no DOI has been reserved or assigned. On deposit, Zenodo assigns the DOI; it must be added here and to CITATION.cff / research-index.json at that time.",
+  "access_right": "open",
+  "creators": [
+    {
+      "affiliation": "Agorail Labs",
+      "name": "Garg, Arjun",
+      "orcid": "0009-0003-3474-0840"
+    }
+  ],
+  "description": "Inaugural release of Agorail Research Notes (AGRN), containing AGRN-0001: a minimal, reproducible case in which a SEPA pain.002 parser (hupe1980/sepa 0.10.0) dropped the standard OrgnlUETR field, so two schema-valid status reports differing only in that field parsed identically and a rejected payment could not be routed to the correct invoice from the parsed report alone. The finding was reported upstream (hupe1980/sepa issue #1); the maintainer implemented a broader shared TransactionRefs design in sepa 0.11.0. The deposit includes the full note, the original 66-document synthetic corpus (313 OrgnlUETR occurrences, 100 distinct values), an 8-fixture reproducer set, a minimal two-version example, and a three-version replay harness: sepa 0.10.0 preserved 0/313 UETRs, while 0.11.0 and 0.12.0 each preserved 313/313 with correct identifier-to-transaction association. All documents are synthetic; no production incident or financial loss is claimed.",
+  "keywords": [
+    "SEPA",
+    "pain.002",
+    "ISO 20022",
+    "UETR",
+    "OrgnlUETR",
+    "Rust",
+    "payment status reports",
+    "reproducible research"
+  ],
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "notes": "Code and fixtures in the deposit are licensed Apache-2.0; prose is CC BY 4.0 (see LICENSING.md in the deposit). The sepa library itself is not part of the deposit. DOI: to be assigned by Zenodo on deposit \u2014 intentionally absent here.",
+  "publication_type": "report",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/hupe1980/sepa/issues/1",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/hupe1980/sepa/commit/49d6379a2c01efc1b9d0353ea949dfd101cc2cbc",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/hupe1980/sepa",
+      "relation": "isDerivedFrom",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://orcid.org/0009-0003-3474-0840",
+      "relation": "isAuthorOf",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "title": "Agorail Research Notes (AGRN) \u2014 AGRN-0001: OrgnlUETR Preservation in a SEPA pain.002 Parser",
+  "upload_type": "publication",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20"
+}

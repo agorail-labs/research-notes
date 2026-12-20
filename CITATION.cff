@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this research, please cite the individual note you used (see its metadata.yaml and note.md); this file cites the repository as a whole."
+title: "Agorail Research Notes (AGRN)"
+type: software
+authors:
+  - family-names: Garg
+    given-names: Arjun
+    orcid: "https://orcid.org/0009-0003-3474-0840"
+    affiliation: "Agorail Labs"
+version: 1.0.0
+date-released: 2026-12-20
+license: CC-BY-4.0
+# Licence note: CC BY 4.0 applies to the research prose and
+# Apache-2.0 to the code and fixtures (see LICENSING.md).
+# date-released is the publication date of v1.0.0. No DOI exists.
+keywords:
+  - reproducible research
+  - ISO 20022
+  - SEPA
+  - pain.002
+  - UETR
+  - Rust
+identifiers:
+  - type: other
+    value: "AGRN-0001"
+    description: "Inaugural note contained in this release"
+references:
+  - type: software
+    title: "sepa"
+    authors:
+      - name: "hupe1980"
+    url: "https://github.com/hupe1980/sepa"
+    notes: "Subject software of AGRN-0001 (releases 0.10.0, 0.11.0, 0.12.0); not redistributed in this repository"

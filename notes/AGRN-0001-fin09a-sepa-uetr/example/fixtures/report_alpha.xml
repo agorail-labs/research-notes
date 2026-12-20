@@ -1,0 +1,9 @@
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pain.002.001.10">
+<CstmrPmtStsRpt>
+<GrpHdr><MsgId>RPT-09A-1</MsgId><CreDtTm>2026-12-19T12:00:00+00:00</CreDtTm></GrpHdr>
+<OrgnlGrpInfAndSts><OrgnlMsgId>ROSTER-09A</OrgnlMsgId><OrgnlMsgNmId>pain.001.001.09</OrgnlMsgNmId></OrgnlGrpInfAndSts>
+<OrgnlPmtInfAndSts><OrgnlPmtInfId>BLOCK-09A</OrgnlPmtInfId><PmtInfSts>PART</PmtInfSts>
+<TxInfAndSts><OrgnlUETR>3f6b8f2e-7c4a-4d1b-9e2a-5c8d0a1b2c3d</OrgnlUETR><TxSts>RJCT</TxSts></TxInfAndSts>
+</OrgnlPmtInfAndSts>
+</CstmrPmtStsRpt>
+</Document>

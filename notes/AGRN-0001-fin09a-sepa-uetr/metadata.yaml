@@ -1,0 +1,21 @@
+id: AGRN-0001
+title: "When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser"
+author: Arjun Garg
+orcid: 0009-0003-3474-0840
+affiliation: Agorail Labs
+status: published
+date_published: 2026-12-20
+type: upstream-engineering-case-study
+date: 2026-12-20
+series: Agorail Research Notes (AGRN)
+release_version: 1.0.0
+subject_software: hupe1980/sepa
+versions_tested: ["0.10.0", "0.11.0", "0.12.0"]
+upstream_issue: https://github.com/hupe1980/sepa/issues/1
+upstream_fix_commit: https://github.com/hupe1980/sepa/commit/49d6379a2c01efc1b9d0353ea949dfd101cc2cbc
+licensing:
+  prose: CC BY 4.0
+  code: Apache-2.0
+  fixtures: Apache-2.0
+doi: none (not assigned)
+verification: "Fresh three-version replay executed 2026-12-20: original 66-document corpus (66 documents, 313 OrgnlUETR occurrences, 100 distinct values) — sepa 0.10.0 preserved 0/313, 0.11.0 313/313, 0.12.0 313/313, per-transaction association checked; minimal example executed, outputs match spec. Corpus (corpus66/), fixtures (fixtures/), example (example/) and replay tooling (replay/) are included in this repository."

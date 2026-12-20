@@ -1,0 +1,49 @@
+{
+  "author": {
+    "affiliation": "Agorail Labs",
+    "name": "Arjun Garg",
+    "orcid": "0009-0003-3474-0840"
+  },
+  "date": "2026-12-20",
+  "licensing": {
+    "code_and_fixtures": "Apache-2.0",
+    "prose": "CC BY 4.0",
+    "see": "LICENSING.md"
+  },
+  "notes": [
+    {
+      "author": "Arjun Garg",
+      "date": "2026-12-20",
+      "date_published": "2026-12-20",
+      "doi": null,
+      "id": "AGRN-0001",
+      "licensing": {
+        "code": "Apache-2.0",
+        "fixtures": "Apache-2.0",
+        "prose": "CC BY 4.0"
+      },
+      "orcid": "0009-0003-3474-0840",
+      "path": "notes/AGRN-0001-fin09a-sepa-uetr/note.md",
+      "status": "published",
+      "subject_software": "hupe1980/sepa",
+      "title": "When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser",
+      "type": "upstream-engineering-case-study",
+      "upstream_refs": [
+        "https://github.com/hupe1980/sepa/issues/1",
+        "https://github.com/hupe1980/sepa/commit/49d6379a2c01efc1b9d0353ea949dfd101cc2cbc",
+        "https://github.com/hupe1980/sepa/releases"
+      ],
+      "verification": "Fresh three-version replay executed 2026-12-20: original 66-document corpus (66 documents, 313 OrgnlUETR occurrences, 100 distinct values) \u2014 sepa 0.10.0 preserved 0/313, 0.11.0 313/313, 0.12.0 313/313, per-transaction identifier association checked; minimal example executed, outputs match spec. Corpus, fixtures, example and replay tooling are included in this repository.",
+      "versions": {
+        "tested": [
+          "0.10.0",
+          "0.11.0",
+          "0.12.0"
+        ]
+      }
+    }
+  ],
+  "series": "Agorail Research Notes (AGRN)",
+  "status": "published",
+  "version": "1.0.0"
+}

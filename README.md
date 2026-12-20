@@ -1,0 +1,60 @@
+# Agorail Research Notes (AGRN)
+
+**v1.0.0 — published 20 December 2026**
+
+Agorail Research Notes is a series of independently useful, reproducible
+technical research notes published by **Agorail Labs**, an independent
+open-source research initiative on the reliability, authorization and
+auditability of software systems. The series includes positive results,
+negative results, and upstream engineering case studies. Every note is
+self-contained: its claims can be checked from the artifacts in this
+repository alone.
+
+**Author:** Arjun Garg — Agorail Labs
+**ORCID:** [0009-0003-3474-0840](https://orcid.org/0009-0003-3474-0840)
+
+## Notes in this release
+
+| ID | Title | Type |
+|---|---|---|
+| AGRN-0001 | [When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser](notes/AGRN-0001-fin09a-sepa-uetr/note.md) | Upstream engineering case study |
+
+## Reproducing a note
+
+Each note directory carries its own `reproduction.md` with exact
+commands, dependency pins and expected results. For AGRN-0001 the
+repository includes everything needed: the original 66-document
+synthetic corpus (`corpus66/`), the 8-fixture minimal reproducer set
+(`fixtures/`), a minimal two-version developer example (`example/`), and
+the three-version replay harness (`replay/`). No private artifacts are
+required.
+
+A dependency-light consistency checker (Python standard library only)
+verifies internal links, metadata, fixture presence and the research
+index:
+
+```sh
+python3 tools/check_archive.py
+```
+
+## Citation
+
+Cite the individual note you use (see its `metadata.yaml` and the
+BibTeX entry in its `note.md`). `CITATION.cff` and `CITATION.bib` cite
+this repository as a whole. No DOI has been assigned to this release.
+
+## Licensing
+
+- Original research prose: **CC BY 4.0** (`LICENSE-CC-BY-4.0.txt`)
+- Original software, tooling and fixtures: **Apache-2.0**
+  (`LICENSE-APACHE-2.0.txt`)
+- Third-party software discussed or used as a dependency is **not**
+  redistributed here; see `NOTICE.md`.
+
+The full mapping is in `LICENSING.md`.
+
+## Contributing and editorial policy
+
+Corrections and reproduction reports are welcome — see
+`CONTRIBUTING.md` and the claims, attribution and correction rules in
+`EDITORIAL_POLICY.md`.
