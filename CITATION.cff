@@ -9,11 +9,43 @@ authors:
     affiliation: "Agorail Labs"
 version: 1.0.0
 date-released: 2026-12-20
-license: CC-BY-4.0
-doi: "10.5281/zenodo.25453798"
-# Licence note: CC BY 4.0 applies to the research prose and
-# Apache-2.0 to the code and fixtures (see LICENSING.md).
+# Mixed licensing (see LICENSING.md for the authoritative mapping):
+# CC BY 4.0 applies to the research prose and metadata; Apache-2.0
+# applies to the software, tooling and fixtures.
+license:
+  - CC-BY-4.0
+  - Apache-2.0
 # date-released is the publication date of v1.0.0.
+# The repository / series itself has no DOI. The Zenodo DOI below
+# belongs to AGRN-0001 alone and appears only in preferred-citation.
+#
+# preferred-citation policy: while this repository contains exactly
+# one published note, preferred-citation points at that note
+# (AGRN-0001) so that GitHub's "Cite this repository" panel cites the
+# note, not the series. When a second note (AGRN-0002 or later) is
+# published, this must be reconsidered in that release's metadata
+# commit: either remove preferred-citation (the repository then cites
+# the series as a whole, and each note is cited individually via its
+# own metadata.yaml / note.md BibTeX) or repoint it deliberately.
+# Do not let it silently keep pointing at AGRN-0001 once the series
+# has more than one note.
+preferred-citation:
+  type: report
+  title: "When the Report Cannot Say Which Invoice Was Rejected: OrgnlUETR Preservation in a SEPA pain.002 Parser"
+  authors:
+    - family-names: Garg
+      given-names: Arjun
+      orcid: "https://orcid.org/0009-0003-3474-0840"
+      affiliation: "Agorail Labs"
+  collection-title: "Agorail Research Notes"
+  year: 2026
+  month: 12
+  date-published: 2026-12-20
+  version: "1.0.0"
+  doi: "10.5281/zenodo.25453798"
+  url: "https://doi.org/10.5281/zenodo.25453798"
+  license: CC-BY-4.0
+  notes: "Agorail Research Notes, AGRN-0001. Technical research note; not peer-reviewed. Archived on Zenodo (record 25453798). The upstream corrective implementation (sepa 0.11.0, TransactionRefs) is by hupe1980, the upstream maintainer."
 keywords:
   - reproducible research
   - ISO 20022
@@ -22,9 +54,6 @@ keywords:
   - UETR
   - Rust
 identifiers:
-  - type: doi
-    value: "10.5281/zenodo.25453798"
-    description: "Zenodo archival DOI for AGRN-0001, the note contained in this release (not a series-level DOI)"
   - type: other
     value: "AGRN-0001"
     description: "Inaugural note contained in this release"

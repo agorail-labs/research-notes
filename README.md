@@ -41,7 +41,7 @@ python3 tools/check_archive.py
 
 Cite the individual note you use (see its `metadata.yaml` and the
 BibTeX entry in its `note.md`). `CITATION.cff` and `CITATION.bib` cite
-this repository as a whole. AGRN-0001, the note in this release, is archived on Zenodo: DOI [10.5281/zenodo.25453798](https://doi.org/10.5281/zenodo.25453798). The DOI identifies AGRN-0001, not the series as a whole.
+this repository as a whole. AGRN-0001, the note in this release, is archived on Zenodo: DOI [10.5281/zenodo.25453798](https://doi.org/10.5281/zenodo.25453798). The DOI identifies AGRN-0001, not the series as a whole. Accordingly, `CITATION.cff` carries no repository-level DOI; its `preferred-citation` points at AGRN-0001 while that is the only published note, so GitHub's citation panel cites the note. When a second note is published, that choice must be reconsidered in that release's metadata commit — either remove `preferred-citation` (series cited as a whole, notes cited individually) or repoint it deliberately; it must not keep pointing at AGRN-0001 by default.
 
 ## Licensing
 
